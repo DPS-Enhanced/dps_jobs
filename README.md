@@ -23,6 +23,12 @@ updating `qbx_core` never wipes these jobs.
 | `judge` | Judge | 1 |
 | `lawyer` | Law Firm | 2 |
 | `da` | District Attorney's Office | 4 |
+| `newspaper_delivery` | Newspaper Delivery | 1 |
+| `miner` | Miner | 1 |
+| `lumberjack` | Lumberjack | 1 |
+
+The last three are open work. They are the job names the Quasar newspaper, miner and lumberjack
+scripts check for. Each has one rank, like `qbx_core`'s own garbage and bus jobs.
 
 A job here with the same name as one in `qbx_core` replaces it. `police`, `judge` and `lawyer`
 replace the stock ones.
@@ -34,7 +40,7 @@ replace the stock ones.
 3. Look for this line in the console:
 
 ```
-[dps_jobs] v0.1.0 ready: 14 jobs added to qbx_core
+[dps_jobs] v0.1.0 ready: 17 jobs added to qbx_core
 ```
 
 Needs `ox_lib` and `qbx_core`.
