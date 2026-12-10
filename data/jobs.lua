@@ -243,4 +243,35 @@ return {
             [3] = { name = 'District Attorney', isboss = true, bankAuth = true, payment = 125 },
         },
     },
+
+    -- ---------- Open work ----------
+    -- The jobs the Quasar job scripts check for. One rank each, like qbx_core's own
+    -- garbage and bus jobs.
+
+    ['newspaper_delivery'] = {
+        label = 'Newspaper Delivery',
+        defaultDuty = true,
+        offDutyPay = false,
+        grades = {
+            [0] = { name = 'Courier', payment = 50 },
+        },
+    },
+
+    ['miner'] = {
+        label = 'Miner',
+        defaultDuty = true,
+        offDutyPay = false,
+        grades = {
+            [0] = { name = 'Miner', payment = 50 },
+        },
+    },
+
+    ['lumberjack'] = {
+        label = 'Lumberjack',
+        defaultDuty = true,
+        offDutyPay = false,
+        grades = {
+            [0] = { name = 'Lumberjack', payment = 50 },
+        },
+    },
 }
