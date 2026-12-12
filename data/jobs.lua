@@ -1,7 +1,7 @@
 -- The DPS job list. Same shape as qbx_core's shared/jobs.lua.
 --
 --   label        the name players see
---   type         what kind of job it is: 'leo' (law enforcement), 'ems', 'military'.
+--   type         what kind of job it is: 'leo' (law enforcement), 'ems', 'military', 'realestate'.
 --                Other scripts use this to decide who counts as police or medical.
 --   grades       the ranks, lowest first. `payment` is the pay per paycheck.
 --   isboss       this rank can hire, fire and promote
@@ -241,6 +241,24 @@ return {
             [1] = { name = 'Assistant DA', payment = 75 },
             [2] = { name = 'Deputy DA', payment = 100 },
             [3] = { name = 'District Attorney', isboss = true, bankAuth = true, payment = 125 },
+        },
+    },
+
+    -- ---------- Business ----------
+
+    -- Real estate. dps_housing treats any job of type 'realestate' as an agency: its agents, on
+    -- duty, list homes and broker sales. The same ranks and pay as the job qbx_core ships.
+    ['realestate'] = {
+        label = 'Real Estate',
+        type = 'realestate',
+        defaultDuty = true,
+        offDutyPay = false,
+        grades = {
+            [0] = { name = 'Recruit', payment = 50 },
+            [1] = { name = 'House Sales', payment = 75 },
+            [2] = { name = 'Business Sales', payment = 100 },
+            [3] = { name = 'Broker', payment = 125 },
+            [4] = { name = 'Manager', isboss = true, bankAuth = true, payment = 150 },
         },
     },
 

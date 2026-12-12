@@ -23,9 +23,13 @@ updating `qbx_core` never wipes these jobs.
 | `judge` | Judge | 1 |
 | `lawyer` | Law Firm | 2 |
 | `da` | District Attorney's Office | 4 |
+| `realestate` | Real Estate | 5 |
 | `newspaper_delivery` | Newspaper Delivery | 1 |
 | `miner` | Miner | 1 |
 | `lumberjack` | Lumberjack | 1 |
+
+`realestate` is the real estate agency. `dps_housing` treats any job with `type = 'realestate'` as
+an agency. It has the same ranks and pay as the job of that name `qbx_core` ships, and replaces it.
 
 The last three are open work. They are the job names the Quasar newspaper, miner and lumberjack
 scripts check for. Each has one rank, like `qbx_core`'s own garbage and bus jobs.
@@ -40,7 +44,7 @@ replace the stock ones.
 3. Look for this line in the console:
 
 ```
-[dps_jobs] v0.1.0 ready: 17 jobs added to qbx_core
+[dps_jobs] v0.1.0 ready: 18 jobs added to qbx_core
 ```
 
 Needs `ox_lib` and `qbx_core`.
