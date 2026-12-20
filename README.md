@@ -20,7 +20,7 @@ updating `qbx_core` never wipes these jobs.
 | `sams` | San Andreas Medical Services (ambulance) | 7 |
 | `lsmc` | Los Santos Medical Center (hospital) | 6 |
 | `lsfd` | Los Santos Fire Department | 9 |
-| `judge` | Judge | 1 |
+| `judge` | Honorary (judge) | 1 |
 | `lawyer` | Law Firm | 2 |
 | `da` | District Attorney's Office | 4 |
 | `realestate` | Real Estate | 5 |
