@@ -57,6 +57,11 @@ Everything is in `data/jobs.lua`.
 - **Rename a rank:** edit its `name`.
 - **Add a rank:** add a line with the next number.
 - **Add a job:** copy a whole block, give it a new lower-case name, and change the rest.
+- **`type`:** what kind of job it is: `'leo'` (law enforcement), `'ems'`, `'military'` or
+  `'realestate'`. Other scripts use it to decide who counts as police or medical. A job can
+  have none.
+- **`isboss`:** on a rank. This rank can hire, fire and promote.
+- **`bankAuth`:** on a rank. This rank can use the department's bank account.
 
 Restart the resource after a change.
 
